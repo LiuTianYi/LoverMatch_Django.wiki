@@ -1,7 +1,7 @@
 ###个人信息数据格式  
 db.restaurants.insert(  
    {  
-      &#8195"userName" : "lee@163.com",//邮箱  
+      "userName" : "lee@163.com",//邮箱  
       "password" : "lee",//密码  
       "name" : lee , //昵称  
       "photoAddresss" : "/home/lovermatch/lee.jpg" ,//照片存储地址  
