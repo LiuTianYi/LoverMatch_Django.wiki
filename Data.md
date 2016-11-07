@@ -9,7 +9,7 @@ db.restaurants.insert(
       "gender" : "male" ,//性别  
       "height" : 176 ,//身高  
       "weight" : 69 ,//体重  
-      "hometownId" : 021345 ,//家乡地址的id  
+      "hometownId" : [02, 13, 45] ,//省、市、县的id  
       "universityId" : 01 ,//大学的对应id  
       "schoolId" : 12 ,//专业id  
       "gradeId" : 2 ,//年级id  
@@ -23,7 +23,7 @@ db.restaurants.insert(
          "gender" : "female" ,//性别为女  
          "height" : [160, 170] ,//身高在160~170之间  
          "weight" : [50, 60] ,//体重在50~60kg之间  
-         "hometownId" : [20,24,32,35] ,//家乡地址id列表  
+         "hometownId" : [[01,03,12],[01,04,10],[01,02,03]] ,//家乡地址id列表  
          "universityId" : [01,03,04] ,//大学id列表  
          "schoolId" : [01,02,12] ,//专业id列表  
          "constellationId" : [12,13] ,//星座id列表  
