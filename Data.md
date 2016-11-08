@@ -23,7 +23,7 @@ db.restaurants.insert(
          "gender" : "female" ,//性别为女  
          "height" : [160, 170] ,//身高在160~170之间  
          "weight" : [50, 60] ,//体重在50~60kg之间  
-         "hometownId" : [[01,03,12],[01,04,10],[01,02,03]] ,//家乡地址id列表  
+         "hometownId" : [\[01,03,12],[01,04,10],[01,02,03]\] ,//家乡地址id列表  
          "universityId" : [01,03,04] ,//大学id列表  
          "schoolId" : [01,02,12] ,//专业id列表  
          "constellationId" : [12,13] ,//星座id列表  
