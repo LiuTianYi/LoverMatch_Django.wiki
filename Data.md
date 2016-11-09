@@ -11,7 +11,9 @@ db.restaurants.insert(
       "weight" : 69 ,//体重  
       "hometownId" : [02, 13, 45] ,//省、市、县的id  
       "universityId" : 01 ,//大学的对应id  
-      "schoolId" : 12 ,//专业id  
+      "major1" : 12 ,//一级学科 
+      "major2" : 12 ,//二级学科
+      "major3" : 12 ,//专业
       "gradeId" : 2 ,//年级id  
       "constellationId" : 06 ,//星座id  
       "hobbiesId" : [01,03,05,08] ,//爱好id列表  
