@@ -9,7 +9,7 @@ db.restaurants.insert(
       "gender" : "male" ,//性别  
       "height" : 176 ,//身高  
       "weight" : 69 ,//体重  
-      "hometownId" : [02, 13, 45] ,//省、市、县的id  
+      "hometownId" : [021345,021346……] ,//省市县1，省市县2……  
       "universityId" : 01 ,//大学的对应id  
       "major1" : [1,2,3] ,//专业  
       "gradeId" : 2 ,//年级id  
@@ -20,7 +20,6 @@ db.restaurants.insert(
       "loverMatched" : null ,//被匹配信息列表，默认为空  
       "features" : {//想找的理想对象特征  
          "age" : [18, 24] ,//年龄在18~24岁  
-         "gender" : "female" ,//性别为女  
          "height" : [160, 170] ,//身高在160~170之间  
          "weight" : [50, 60] ,//体重在50~60kg之间  
          "hometownId" : [\[01,03,12],[01,04,10],[01,02,03]\] ,//家乡地址id列表  
@@ -31,12 +30,11 @@ db.restaurants.insert(
       },  
       "percentage" : {//理想对象的各部分要求所占比例，和为1  
          "age" : 0.1,//年龄所占比例为0.1，以下类推  
-         "gender" : 0.2,  
          "height" : 0.1,  
          "weight" : 0.1,  
          "hometownId" : 0.3,  
          "universityId" : 0.2,  
-         "schoolId" : 0,  
+         "schoolId" : 0.2,  
          "constellationId" : 0,  
          "hobbiesId" : 0  
       }  
