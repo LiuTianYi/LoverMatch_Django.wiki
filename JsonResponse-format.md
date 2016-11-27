@@ -1,5 +1,5 @@
 ##JsonResponse格式
-####signup方法  
+####**signup**方法  
 
 {'code':0}----注册成功
 
@@ -7,7 +7,7 @@
 
 {'code':-2}----昵称已被注册过
 
-####login方法  
+####**login**方法  
 
 {'code':0}----登录成功
 
@@ -17,7 +17,13 @@
 
 {'code':-3}----已注册，但是没有验证邮箱
 
-####match方法  
+####**showinfo**方法
+
+{'code':0, 'data':{个人数据}, 'features':{特征数据}, 'percentage':{比例数据}}----显示个人信息成功，
+
+{'code':-1}----session过期或未找到session
+
+####**match**方法  
 
 {'code':0, 'list':[(UserObject1, 0.95), (UserObject2, 0.90)]}----匹配成功，返回长度为n的列表，元素按匹配度大小排序
 
