@@ -1,4 +1,5 @@
-signup方法返回的JsonResponse格式如下：
+##JsonResponse格式
+####signup方法  
 
 {code:0}----注册成功
 
@@ -6,3 +7,12 @@ signup方法返回的JsonResponse格式如下：
 
 {code:-2}----昵称已被注册过
 
+####login方法  
+
+{code:0}----登录成功
+
+{code:-1}----用户没有注册
+
+{code:-2}----没有用post方法请求
+
+{code:-3}----已注册，但是没有验证邮箱
