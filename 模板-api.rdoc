@@ -2,8 +2,18 @@ post
 # 点击更新个人信息的时候，返回推荐的模板列表
 
 parameters
-{
-}
+   {
+      "name":'test',
+      "age":18,
+      "gender":0,
+      "height":167,
+      "weight":57,
+      "hometownid":010203,
+      "schoolid":[1,2,3],   #这是专业，不是学校，[一级学科,二级学科,三级学科]
+      "gradeId":4,
+      "constellationId":3,
+      "hobbiesId":[3,4,5]
+   }
 
 response:
 
