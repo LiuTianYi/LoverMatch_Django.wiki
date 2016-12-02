@@ -12,7 +12,7 @@ parameters
       "schoolid":[1,2,3],  # init [1,1,1]这是专业，不是学校，[一级学科,二级学科,三级学科]
       "gradeId":4,         # init 1
       "constellationId":3, # init 1
-      "hobbiesId":[3,4,5]  # init[]
+      "hobbiesId":[3,4,5]  # init [1,1,1]
    }
 
 response:   # 如果没有可以match的模板 返回的是 {"data":[]}
