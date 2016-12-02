@@ -1,0 +1,54 @@
+post
+# 点击更新个人信息的时候，返回推荐的模板列表
+
+parameters
+{
+}
+
+response:
+{"data":
+   [
+      {
+         "features":{
+            "age":[18,20],                 
+            "height":[167,180],
+            "hometownId":[030203,010203],
+            "universityId":[1,2],
+            "schoodid":[[01,02,12],[01,02,14]],
+            "constellationId":[1,2],
+            "hobbiesId":[2,3],
+         },
+         "percentage":{
+            "age":0.1,
+            "height":0.1,
+            "weight":0.1,
+            "hometownId":0.1,
+            "universityId":0.1,
+            "schoodid":0.1,
+            "constellationId":0.1,
+            "hobbiesId":0.1
+         }
+      },
+      {
+         "features":{
+            "age":[18,20], 
+            "height":[167,180],
+            "hometownId":[030203,010203],
+            "universityId":[1,2],
+            "schoodid":[[01,02,12],[01,02,14]],
+            "constellationId":[1,2],
+            "hobbiesId":[2,3],
+         },
+         "percentage":{
+            "age":0.1,
+            "height":0.1,
+            "weight":0.1,
+            "hometownId":0.1,
+            "universityId":0.1,
+            "schoodid":0.1,
+            "constellationId":0.1,
+            "hobbiesId":0.1
+         }
+      }
+   ]
+}
