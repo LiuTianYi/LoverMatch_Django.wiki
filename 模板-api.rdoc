@@ -5,6 +5,10 @@ parameters
    {          
       "age":18,            # init 0
       "gender":0,          # init 0
+      "hometownId":030203,
+      "universityId":1,
+      "schoodid":[01,02,12],
+      "hobbiesId":[2,3]
    }
 
 response:   # 如果没有可以match的模板 返回的是 {"data":[]}
@@ -19,7 +23,6 @@ response:   # 如果没有可以match的模板 返回的是 {"data":[]}
                "hometownId":[030203,010203],
                "universityId":[1,2],
                "schoodid":[[01,02,12],[01,02,14]],
-               "constellationId":[1,2],
                "hobbiesId":[2,3],
             },
             "percentage":{
@@ -29,7 +32,6 @@ response:   # 如果没有可以match的模板 返回的是 {"data":[]}
                "hometownId":0.1,
                "universityId":0.1,
                "schoodid":0.1,
-               "constellationId":0.1,
                "hobbiesId":0.1
             }
          },
@@ -41,7 +43,6 @@ response:   # 如果没有可以match的模板 返回的是 {"data":[]}
                "hometownId":[030203,010203],
                "universityId":[1,2],
                "schoodid":[[01,02,12],[01,02,14]],
-               "constellationId":[1,2],
                "hobbiesId":[2,3],
             },
             "percentage":{
@@ -51,7 +52,6 @@ response:   # 如果没有可以match的模板 返回的是 {"data":[]}
                "hometownId":0.1,
                "universityId":0.1,
                "schoodid":0.1,
-               "constellationId":0.1,
                "hobbiesId":0.1
             }
          }
