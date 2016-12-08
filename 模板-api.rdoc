@@ -2,17 +2,9 @@ get_models/
 # 通过用户更新的信息，返回推荐的模板列表,
 
 parameters
-   {
-      "name":'test',       # init ""          
+   {          
       "age":18,            # init 0
       "gender":0,          # init 0
-      "height":167,        # init 0
-      "weight":57,         # init 0
-      "hometownid":010203, # init 010101
-      "schoolid":[1,2,3],  # init [1,1,1]这是专业，不是学校，[一级学科,二级学科,三级学科]
-      "gradeId":4,         # init 1
-      "constellationId":3, # init 1
-      "hobbiesId":[3,4,5]  # init [1,1,1]
    }
 
 response:   # 如果没有可以match的模板 返回的是 {"data":[]}
@@ -23,6 +15,7 @@ response:   # 如果没有可以match的模板 返回的是 {"data":[]}
             "features":{
                "age":[18,20],                 
                "height":[167,180],
+               "weight":[70,80],
                "hometownId":[030203,010203],
                "universityId":[1,2],
                "schoodid":[[01,02,12],[01,02,14]],
@@ -44,6 +37,7 @@ response:   # 如果没有可以match的模板 返回的是 {"data":[]}
             "features":{
                "age":[18,20], 
                "height":[167,180],
+               "weight":[70,80],
                "hometownId":[030203,010203],
                "universityId":[1,2],
                "schoodid":[[01,02,12],[01,02,14]],
